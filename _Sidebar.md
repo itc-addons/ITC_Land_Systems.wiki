@@ -2,7 +2,7 @@
 
 ### Modular Tablet
 
-#### Overview
+* Overview
 
 #### Apps
 
@@ -11,12 +11,14 @@
 
 ### G15x Medium Howitzers
 
-### G15x Loader's interface
-
-### G15x Munitions
-
-### G15x Sight
+* G15x Loader's interface
+* G15x Munitions
+* G15x Sight
 
 ### M230 MLRS
 
+* Overview
+
 ### CIWS
+
+* Overview
