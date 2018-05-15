@@ -7,6 +7,8 @@ The following are the included SPH systems derived from the existing Arma 3 SPHs
 * M4 mod. 0 Sholef 2 - 155mm
 * 2S9 mod. 0 Sochor 2 - 152mm
 
+***
+
 ## G15x Ammo Handler & Autoloader
 ![](https://i.imgur.com/diMInlN.jpg)
 
@@ -21,6 +23,12 @@ Firing will start the autoloader, if a round count of 1 or more has been set it 
 
 Unloading a shell at any point essentially cancels the autoloader queue, regardless of round count specified, and will allow the gunner to set new settings.
 
+***
+
 ## G15x Munitions
+ITC Land Systems adds a number of improvements and improved functionality to the available ammunition for 155mm and 152mm howitzers in Arma 3.
+
+
+***
 
 ## G15x Sights
