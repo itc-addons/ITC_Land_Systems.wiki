@@ -8,3 +8,7 @@ The following are the included SPH systems derived from the existing Arma 3 SPHs
 * 2S9 mod. 0 Sochor 2
 
 ## G15x Ammo Handler & Autoloader
+
+## G15x Munitions
+
+## G15x Sights
