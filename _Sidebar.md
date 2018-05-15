@@ -20,7 +20,7 @@
 
 ### G15x Medium Howitzers
 
-* G15x Loader's interface
+* G15x Ammo Handler & Autoloader
 * G15x Munitions
 * G15x Sight
 
