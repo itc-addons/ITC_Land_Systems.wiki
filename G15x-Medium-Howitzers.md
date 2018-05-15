@@ -27,7 +27,18 @@ Unloading a shell at any point essentially cancels the autoloader queue, regardl
 
 ## G15x Munitions
 ITC Land Systems adds a number of improvements and improved functionality to the available ammunition for 155mm and 152mm howitzers in Arma 3.
+The following munitions are available in both calibers.
+* G15x HEX - High Explosive - Fuze Modes: Proximity, Point Detonate, Delay, Time
+* G15x SMO - Smoke - Fuze Modes: Time
+* G15x ICM - DPICM - Fuze Modes: Time
+* G15x MAP - Mines Anti-Personell - Fuze Modes: Time
+* G15x MAT - Mines Anti-Tank - Fuze Modes: Time
+* G15x ILL - Illumination - Fuze Modes: Time
+* G15x LGM - Laser Guided Munition - Fuze Modes: Proximity, Point Detonate, Delay 
+* G15x PGM - GPS Guided Munition - Fuze Modes: Proximity, Point Detonate, Delay
 
+We have also created a specialist Anti-Armour munition called EXTRA, this is available only for 155mm systems at the moment.
+* G15x EXTRA - Anti-Armour Parachute - Fuze Modes: Time
 
 ***
 
