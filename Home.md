@@ -6,7 +6,7 @@ These include:
 * Improved Gunner's Sight for SPH and MLRS platforms.
 * Improvements to AR2 Darter UAS.
 * New 155mm and 152mm howitzer ammunition including 3 new special purpose types including 2 PGMs and 1 new anti armour shell.
-* New Multi Function Fuzes for artillery shells including: Proximity, Point Detonate, Delay, and Timed functionality.
+* New Multi Option Fuzes for artillery shells including: Proximity, Point Detonate, Delay, and Timed functionality.
 * CRAM system for vanilla Phalanx and Sea Sparrow systems.
 * Overhaul to vanilla artillery accuracy.
 * Variants of vanilla IDF systems with these features implemented.
