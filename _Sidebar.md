@@ -18,8 +18,7 @@
 * Battery Control System
 * Self Propelled Howitzer
 
-### G15x Medium Howitzers
-
+### [G15x Medium Howitzers](https://github.com/itc-addons/ITC_Land_Systems/wiki/G15x-Medium-Howitzers)
 * G15x Ammo Handler & Autoloader
 * G15x Munitions
 * G15x Sight
