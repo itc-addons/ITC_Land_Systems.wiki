@@ -9,3 +9,4 @@ These include:
 * New Multi Function Fuzes for artillery shells including: Proximity, Point Detonate, Delay, and Timed functionality.
 * CRAM system for vanilla Phalanx and Sea Sparrow systems.
 * Overhaul to vanilla artillery accuracy.
+* Variants of vanilla IDF systems with these features implemented.
