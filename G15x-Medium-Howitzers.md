@@ -38,8 +38,41 @@ The following munitions are available in both calibers.
 * G15x PGM - GPS Guided Munition - Fuze Modes: Proximity, Point Detonate, Delay
 
 We have also created a specialist Anti-Armour munition called EXTRA, this is available only for 155mm systems at the moment.
-* G15x EXTRA - Anti-Armour Parachute - Fuze Modes: Time
+* G15x EXTRA - Parachute Deployed Anti-Armour Guided Munition - Fuze Modes: Time
 
 ***
 
 ## G15x Sights
+
+***
+
+## In-game Logistics/Resupply and Notes for Mission Makers
+### Adding extra ammunition to an SPH
+Due to the way the ammohandler works, the magazines compatible with the vehicle weapon are not the ones that need to be added to the vehicle.
+These must be added using the _addMagazine_ or any variant used for adding vehicle magazines to a vehicle. Note: These do not go in vehicle cargo.
+Below is a list of vehicle magazine classnames for use with the ammohandler and the included SPH systems.
+
+1. 155mm Munitions
+* itc_land_g155hex - High Explosive
+* itc_land_g155smo - Smoke
+* itc_land_g155ill - Illumination
+* itc_land_g155icm - DPICM
+* itc_land_g155map - Mines Anti Personell
+* itc_land_g155mat - Mines Anti Tank
+* itc_land_g155pgm - GPS Guided Munition
+* itc_land_g155lgm - Laser Guided Munition
+* itc_land_g155ext - EXTRA
+
+2. 152mm Munitions
+* itc_land_g152hex - High Explosive
+* itc_land_g152smo - Smoke
+* itc_land_g152ill - Illumination
+* itc_land_g152icm - DPICM
+* itc_land_g152map - Mines Anti Personell
+* itc_land_g152mat - Mines Anti Tank
+* itc_land_g152pgm - GPS Guided Munition
+* itc_land_g152lgm - Laser Guided Munition
+
+### In game logistics and resupply
+We recommend using the [ACE3 Rearm Framework](https://ace3mod.com/wiki/feature/rearm.html) with these vehicles, using the "Specific Magazines" method and dedicated resupply vehicles for the firing group.
+
