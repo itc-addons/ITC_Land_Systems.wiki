@@ -43,6 +43,8 @@ We have also created a specialist Anti-Armour munition called EXTRA, this is ava
 ***
 
 ## G15x Sights
+![](https://i.imgur.com/OTnakFh.jpg)
+We have created two information displays to provide player gunners useful information regarding gun alignment and autoloader settings and status.
 
 ***
 
