@@ -35,4 +35,5 @@
 
 * Overview
 * Implementation
+* In-game usage
 * Compatibility
