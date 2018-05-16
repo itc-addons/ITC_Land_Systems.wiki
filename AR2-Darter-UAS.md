@@ -17,7 +17,7 @@ Below is a list of the pack UAS items to add to a cargo crate, vehicle cargo spa
 * ITC_Land_O_AR2i_Packed- CSAT variant
 * ITC_Land_I_AR2i_Packed- AAF variant
 
-**AR-2**
+**AR-2e**
 * ITC_Land_B_AR2e_Packed- NATO variant
 * ITC_Land_O_AR2e_Packed- CSAT variant
 * ITC_Land_I_AR2e_Packed- AAF variant
