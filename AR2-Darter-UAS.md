@@ -7,4 +7,14 @@ These include the ability to carry the system and deploy it from any backpack wi
 
 ## New Variants
 ### AR-2i Darter 2
+The AR-2i is for the most part the same as the base AR-2 however, it has an altered turret optic display providing a much needed improvement to the target information.
+
+The new display offers the follow added readouts:
+* Target and UAS Grids to 10 figures.
+* Target and UAS Altitude above sea level
+* Bearing to target in degrees and NATO Mils
+
+These new readouts vastly improves the systems capability as a tool for forward observers and JTAC/FACs, and as a reconnaissance tool in general.
+ 
 ### AR-2e Darter
+The AR-2e is a variant meant for TvT / PvP use. The systems thermal optics have been removed and the zoom power of it's main optic has been significantly decreased. Further to this the system's flight time is 15% of the default AR-2, meaning it needs a supply of UAV batteries for sustained usage.
