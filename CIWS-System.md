@@ -23,6 +23,9 @@ Due to the system being based on radar detecting targets, CIWS effectiveness is 
 
 The Mk21 Centurion and Praetorian 1C will greatly benefit from having a friendly datalinked radar like the AWC 303 Nyx Recon deployed with them.
 
+![](https://i.imgur.com/UBf3ATv.png)
+_Praetorian 1C deployed with a datalinked radar vehicle_
+
 The Praetorian 2 Mod 0 for this reason has a greatly improved radar, making it much more effective when operating independently compared to its vanilla counterpart.
 
 ## Compatibility
