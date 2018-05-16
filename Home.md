@@ -11,5 +11,6 @@ These include:
 * Overhaul to vanilla artillery accuracy.
 * Variants of vanilla IDF systems with these features implemented.
 
+Chat and Other
 * [ITC Land Systems Trello Board](https://trello.com/b/zwhOr29H/itc-land-systems)
 * [ITC Land Systems Discord Chat](https://discord.gg/N3MnR7C)
