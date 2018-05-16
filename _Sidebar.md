@@ -9,7 +9,7 @@
 
 ## Documentation
 
-### Modular Tablet
+### [Modular Tablet](https://github.com/itc-addons/ITC_Land_Systems/wiki/Modular-Tablet)
 
 * Overview
 
