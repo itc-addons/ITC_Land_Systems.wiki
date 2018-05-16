@@ -1,4 +1,4 @@
-# (ITC Land Systems)[https://github.com/itc-addons/ITC_Land_Systems/wiki]
+# [ITC Land Systems](https://github.com/itc-addons/ITC_Land_Systems/wiki)
 
 ## Tutorials
 
