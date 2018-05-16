@@ -29,7 +29,9 @@ The Praetorian 2 Mod 0 for this reason has a greatly improved radar, making it m
 
 ### Included
 
-ITC Land CIWS considers the following base classes targets: `"Sh_155mm_AMOS","Sh_82mm_AMOS_guided","Missile_AGM_02_F","LaserBombCore","BombCore"`. This means that everything inheriting from these classes will also be considered a target. As an example: `Missile_AGM_02_F` is the vanilla Maverick missile, but everything that is based on this config will also be considered a target, including RHS AFRF's KH-55 missiles.
+ITC Land CIWS considers the following base classes targets: `"Sh_155mm_AMOS","Sh_82mm_AMOS_guided","Missile_AGM_02_F","LaserBombCore","BombCore"`. This means that everything inheriting from these classes will also be considered a target. 
+
+**As an example**: `Missile_AGM_02_F` is the vanilla Maverick missile, but everything that is based on this config will also be considered a target, including RHS AFRF's KH-55 missiles.
 
 ![](https://i.imgur.com/2MNajqx.jpg)
 Vanilla Praetorian 1C and Mk21 Centurion engaging an incoming Kh-55 cruise missile
