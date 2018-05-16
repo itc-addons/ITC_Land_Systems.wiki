@@ -4,6 +4,21 @@ ITC Land Systems includes improvements to the usability of the AR2 Darter UAS.
 These include the ability to carry the system and deploy it from any backpack with sufficient space, as well as the addition 2 new variants of the system.
 
 ## Deploying From a Backpack
+ITC Land Systems allows a user to carry a packed AR-2 in a rucksack with sufficient space. While carrying a packed UAS they can then deploy it from their rucksack and pack it up again once finished.
+Below is a list of the pack UAS items to add to a cargo crate, vehicle cargo space, or unit inventory.
+
+**AR-2**
+* ITC_Land_B_UAV_Packed - NATO variant
+* ITC_Land_O_UAV_Packed - CSAT variant
+* ITC_Land_I_UAV_Packed - AAF variant
+**AR-2i**
+* ITC_Land_B_AR2i_Packed- NATO variant
+* ITC_Land_O_AR2i_Packed- CSAT variant
+* ITC_Land_I_AR2i_Packed- AAF variant
+**AR-2**
+* ITC_Land_B_AR2e_Packed- NATO variant
+* ITC_Land_O_AR2e_Packed- CSAT variant
+* ITC_Land_I_AR2e_Packed- AAF variant
 
 ## New Variants
 ### AR-2i Darter 2
