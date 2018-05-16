@@ -12,3 +12,4 @@ These include:
 * Variants of vanilla IDF systems with these features implemented.
 
 [ITC Land Systems Trello Board](https://trello.com/b/zwhOr29H/itc-land-systems)
+[ITC Land Systems Discord Chat](https://discord.gg/N3MnR7C)
