@@ -49,17 +49,20 @@ We have created three information displays to provide player gunners useful info
 These are added using the turretInfoType config setting on the same turret as the gun.
 
 **Basic Gunner Sight:** _ITC_Land_RscGunnerSightSPH_
+
 Shown above.
 This is intended to be used with the standard Arma 3 mortar sight model.
 It displays the gun's current azimuth and quadrant, as well as the current fire mission azimuth and quadrant if set manually or through the vehicle CFCS.
 It also includes a readout of the current autoloader settings and status, as well as a rounds fired count if a round count has been set.
 
 **Alternate Gunner Sight:** _ITC_Land_RscAltGunnerSightSPH_
+
 This is intended to be used for adding compatibility with 3rd party mods and should fit with most custom sight models and vehicles that do not use the Arma 3 mortar sight model.
 It displays the gun's current azimuth and quadrant, as well as the current fire mission azimuth and quadrant if set manually or through the vehicle CFCS.
 It also includes a readout of the current autoloader settings and status.
 
 **MLRS Gunner Sight:** _ITC_Land_RscGunnerSightMLRS_
+
 This is intended to be used for MLRS or SPH systems using the mortar sight model but without the G15x ammo handler and autoloader.
 It displays the gun's current azimuth and quadrant, as well as the current fire mission azimuth and quadrant if set manually or through the vehicle CFCS.
 
