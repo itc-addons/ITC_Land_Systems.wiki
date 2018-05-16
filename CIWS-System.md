@@ -37,7 +37,7 @@ ITC Land CIWS considers the following base classes targets: `"Sh_155mm_AMOS","Sh
 **As an example**: `Missile_AGM_02_F` is the vanilla Maverick missile, but everything that is based on this config will also be considered a target, including RHS AFRF's KH-55 missiles.
 
 ![](https://i.imgur.com/2MNajqx.jpg)
-Vanilla Praetorian 1C and Mk21 Centurion engaging an incoming Kh-55 cruise missile
+_Vanilla Praetorian 1C and Mk21 Centurion engaging an incoming Kh-55 cruise missile_
 
 ### Expanding your own
 
