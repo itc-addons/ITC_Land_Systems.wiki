@@ -2,7 +2,7 @@
 
 ## Tutorials
 
-* Calculating a firemission with BCS
+* [Calculating a firemission with BCS](https://github.com/itc-addons/ITC_Land_Systems/wiki/Calculating-a-firemission-with-BCS)
 * Using time fuzed & special munitions
 * Using guided munitions
 * Calculating a firemission with C-FCS
