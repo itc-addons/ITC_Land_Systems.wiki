@@ -1,5 +1,7 @@
 This tutorial will tell you how to calculate a firemission with the BCS.
 
+**Important:** All directions in the BCS are in mils.
+
 ***
 
 ## 1. Ensure your battery setup is correct
@@ -44,3 +46,18 @@ The Sheaf Type field has the following options: **Note: The input fields under t
 * Length: are over which rounds will be distributed
 
 ## 4. Solutions
+
+The solutions page will show you the calculated solutions, and let you cycle through them. Solutions are shown as low-high alternating.
+
+**SHOT**
+
+The solutions page has a shot timer which will count down your time to impact. The status of this will also be shown in the mission list of the sidebar, where the mission next to the name will say SHOT when the timer is started, and SPLASH at the configured time before impact.
+
+## 5. Adjustments
+
+The adjustments page will let you adjust firemissions. The input fields are:
+
+* OT: Observer to Target direction, the axist off which the adjustment will be calculated(can be 0 for north when adjusting with cardinal directions)
+* AD: Add/Drop, how far you're adjust forwards or backwards along the OT, for Drop, use negative values
+* LR: Left/Right, how far you're adjust left or right along the OT, for Left, use negative values
+* UD: Up/Down, how far you're adjusting up or down in elevation, for down, use negative values
