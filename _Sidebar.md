@@ -3,8 +3,8 @@
 ## Tutorials
 
 * [Calculating a firemission with BCS](https://github.com/itc-addons/ITC_Land_Systems/wiki/Calculating-a-firemission-with-BCS)
-* Using time fuzed & special munitions
-* Using guided munitions
+* [Using time fuzed & special munitions](https://github.com/itc-addons/ITC_Land_Systems/wiki/Using-Time-Fuzed-and-Guided-munitions)
+* [Using guided munitions](https://github.com/itc-addons/ITC_Land_Systems/wiki/Using-Time-Fuzed-and-Guided-munitions)
 * [Calculating a firemission with C-FCS](https://github.com/itc-addons/ITC_Land_Systems/wiki/Self-Propelled-Howitzer)
 
 ## Documentation
