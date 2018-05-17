@@ -23,9 +23,8 @@
 * G15x Munitions
 * G15x Sight
 
-### M230 MLRS
+### [M239 MLRS](https://github.com/itc-addons/ITC_Land_Systems/wiki/M230-MLRS)
 
-* Overview
 ### [AR2 Darter UAS](https://github.com/itc-addons/ITC_Land_Systems/wiki/AR2-Darter-UAS)
 
 * Deploying From a Backpack
