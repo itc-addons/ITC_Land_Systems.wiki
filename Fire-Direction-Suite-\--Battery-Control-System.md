@@ -26,7 +26,6 @@ When the SAVE GUN button is used, and the gun number is already taken, the gun w
 
 Location Stores can be used to load in positions for pre-planned targets, or for use in shift or polar firemissions.
 
-***
+# Firemission pages
 
-# Conducting Firemissions
-
+For information on the firemission pages, have a look at the "calculating a firemission with the BCS" tutorial.
