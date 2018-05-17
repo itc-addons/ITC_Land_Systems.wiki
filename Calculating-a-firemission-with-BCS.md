@@ -30,5 +30,17 @@ The Ammo Type input field is important, as it will differently calculate a firem
 
 **Sheaf Type**
 
-The Sheaf Type field has the following options
-* Parallel
+The Sheaf Type field has the following options: **Note: The input fields under the sheaf type only affect Special Sheafs **
+* Parallel: All guns fire the same azimuth and deflection
+* Converged: All guns will fire directly on the target location
+* Linear: Guns will engage perpendicular to the gun target line with a 40m spread
+* Open: Guns will engage perpendicular to the gun target line with a 60m spread
+* Special: Guns will engage based on the following input fields. 
+
+**Special Sheaf Input**
+
+* Quick Sheaf: Will engage perpendicular to the gun-target line
+* Direction: direction of sheaf used if quick sheaf is off
+* Length: are over which rounds will be distributed
+
+## 4. Solutions
