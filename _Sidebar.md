@@ -15,7 +15,7 @@
 
 #### Apps
 
-* Battery Control System
+* [Battery Control System](https://github.com/itc-addons/ITC_Land_Systems/wiki/Battery-Control-System)
 * [Self Propelled Howitzer](https://github.com/itc-addons/ITC_Land_Systems/wiki/Self-Propelled-Howitzer)
 
 ### [G15x Medium Howitzers](https://github.com/itc-addons/ITC_Land_Systems/wiki/G15x-Medium-Howitzers)
