@@ -16,7 +16,7 @@
 #### Apps
 
 * Battery Control System
-* Self Propelled Howitzer
+* [Self Propelled Howitzer](https://github.com/itc-addons/ITC_Land_Systems/wiki/Self-Propelled-Howitzer)
 
 ### [G15x Medium Howitzers](https://github.com/itc-addons/ITC_Land_Systems/wiki/G15x-Medium-Howitzers)
 * G15x Ammo Handler & Autoloader
