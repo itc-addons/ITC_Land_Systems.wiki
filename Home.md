@@ -1,4 +1,7 @@
+![](https://i.imgur.com/p4uAFsO.png)
+
 ITC Land Systems adds additional functionality and features to various ground systems present in vanilla ArmA 3.
+
 These include:
 * Battery Control System
 * Commander's Fire Control System for SPH and MLRS platforms.
