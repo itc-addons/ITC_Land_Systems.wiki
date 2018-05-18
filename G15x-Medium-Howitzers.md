@@ -45,8 +45,10 @@ We have also created a specialist Anti-Armour munition called EXTRA, this is ava
 ## G15x Sights
 ![](https://i.imgur.com/OTnakFh.jpg)
 
-We have created three information displays to provide player gunners useful information regarding gun alignment and autoloader settings and status.
-These are added using the turretInfoType config setting on the same turret as the gun.
+We have created three information displays to provide player gunners useful information regarding gun alignment and autoloader settings and status. These are viewed as any other vehicle weapon sight is in arma.
+
+### For Addon Makers
+These new displays are added using the turretInfoType config setting on the same turret as the gun.
 
 **Basic Gunner Sight:** _ITC_Land_RscGunnerSightSPH_
 
