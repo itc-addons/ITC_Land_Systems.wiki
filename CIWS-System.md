@@ -42,3 +42,11 @@ _Vanilla Praetorian 1C and Mk21 Centurion engaging an incoming Kh-55 cruise miss
 ### Expanding your own
 
 Compatibility can be added on a mission basis, the compatible base classes are stored in an array named `ITC_LAND_CIWS_INTERCEPTABLE`, this means mission makers can freely add or remove ammo classnames from this array.
+
+Compatibility can also be added through addons, by expanding the interceptable array with more ammo classnames. It is stored in configFile >> itc_land_ciws
+`
+class itc_land_ciws {
+  interceptable[] = {"Sh_155mm_AMOS","Sh_82mm_AMOS_guided","Missile_AGM_02_F","LaserBombCore","BombCore"};
+}
+
+`
