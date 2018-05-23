@@ -8,6 +8,8 @@
 
 Used to receive all current shell tracking data from the CORBA system.
 
+**target:** origin
+
 **return type:** returnCobraData
 
 **return data**: [origins, engagements, activeShells]
@@ -15,6 +17,8 @@ Used to receive all current shell tracking data from the CORBA system.
 ## Broadcasting
 
 ### shellDetected
+
+Broadcasts whenever COBRA detects a mortar shell.
 
 **target:** 0000
 
