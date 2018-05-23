@@ -6,7 +6,9 @@ Datalink functions documented here are categorised in two types:
 
 For example, the sirens use RECV functions to be turned on. The COBRA uses an XMIT function to send information about an incoming shell every time it detects one.
 
-Using a RECV function: `[targetID,senderID,header,type,data] call itc_land_datalink_fnc_transmit;`
+Calling a RECV function: 
+
+`[targetID,senderID,header,type,data] call itc_land_datalink_fnc_transmit;`
 
 # Methods
 
