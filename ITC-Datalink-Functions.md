@@ -16,17 +16,17 @@ Calling a RECV function:
 
 ### RECV: Get all counter battery radar data
 
-**header: cobra**
-
-**type: getData**
-
-**params: none **
-
-Request the COBRA send back its tracked data. It will return a broadcast with the following data:
-
-|  key      | description  |
+|  field    | description  |
 | :-------- | :--------- |
 | header    | cobra      |
 | type      | getData    |
+| data      | none |
+
+Request the COBRA send back its tracked data. It will return a broadcast with the following data:
+
+|  field    | description  |
+| :-------- | :--------- |
+| header    | cobra      |
+| type      | returnCobraData    |
 | data      | [origins, engagements, activeShells] |
 
