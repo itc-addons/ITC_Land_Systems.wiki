@@ -1,31 +1,12 @@
 # AWC 305 Nyx COBRA
 
-**Header:** cobra
+**type: getData**
 
-## Receiving
+**params:** none
 
-### getData
-
-Used to receive all current shell tracking data from the CORBA system.
-
-**target:** origin
-
-**return type:** returnCobraData
-
-**return data**: [origins, engagements, activeShells]
-
-## Broadcasting
-
-### shellDetected
-
-Broadcasts whenever COBRA detects a mortar shell.
-
-**target:** 0000
-
-**data:** [impactPoint, TOF]
-
-# COBRA Siren
-
-**Header:** siren
-
-## Receiving
+Request the COBRA send back its tracked data. It will return a broadcast with the following data:
+|  asd      |  ads       |
+| :-------- | :--------- |
+| header    | cobra      |
+| type      | getData    |
+| data      |            |
